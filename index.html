@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MI Risk in South Asians | Machine Learning Approaches</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Three.js Canvas Container -->
+    <div id="canvas-container"></div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-logo">
+            <span class="heart-icon">❤</span>
+            <span>CardioML</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active" data-section="0">Overview</a>
+            <a href="#crisis" class="nav-link" data-section="1">The Crisis</a>
+            <a href="#risk-factors" class="nav-link" data-section="2">Risk Factors</a>
+            <a href="#ml-approach" class="nav-link" data-section="3">ML Approach</a>
+            <a href="#future" class="nav-link" data-section="4">Future</a>
+        </div>
+    </nav>
+
+    <!-- Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <!-- Main Content Sections -->
+    <main class="content-wrapper">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="section-content">
+                <div class="hero-badge">Nature | npj Cardiovascular Health 2025</div>
+                <h1 class="hero-title">
+                    <span class="title-line">Addressing</span>
+                    <span class="title-line highlight">Myocardial Infarction</span>
+                    <span class="title-line">in South Asian Populations</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Exploring risk factors and machine learning approaches to combat 
+                    the leading cause of death in South Asian communities
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">17.9M</span>
+                        <span class="stat-label">Annual Deaths from MI Globally</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">40%</span>
+                        <span class="stat-label">Higher Risk for South Asians</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">10</span>
+                        <span class="stat-label">Years Earlier Onset</span>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="scroll-arrow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Crisis Section -->
+        <section id="crisis" class="section crisis-section">
+            <div class="section-content">
+                <div class="section-label">01 — The Crisis</div>
+                <h2 class="section-title">A Disproportionate Burden</h2>
+                <div class="crisis-grid">
+                    <div class="crisis-card">
+                        <div class="card-icon">🫀</div>
+                        <h3>52% of Deaths</h3>
+                        <p>In India, cardiovascular disease accounts for 52% of deaths before age 70, compared to just 23% in Western populations.</p>
+                    </div>
+                    <div class="crisis-card highlight-card">
+                        <div class="card-icon">📊</div>
+                        <h3>$237 Billion</h3>
+                        <p>Projected productivity loss in India due to cardiovascular disease — a staggering economic impact on the region.</p>
+                    </div>
+                    <div class="crisis-card">
+                        <div class="card-icon">⚠️</div>
+                        <h3>Underestimated Risk</h3>
+                        <p>Traditional risk scores like Framingham, ASCVD, and QRISK consistently underestimate cardiovascular risk in South Asians.</p>
+                    </div>
+                </div>
+                <div class="quote-block">
+                    <blockquote>
+                        "South Asians tend to develop metabolic abnormalities at a lower BMI and waist circumference than their White counterparts, suggesting genetic and ecological influences on cardiovascular outcomes."
+                    </blockquote>
+                    <cite>— MASALA Study Findings</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- Risk Factors Section -->
+        <section id="risk-factors" class="section risk-section">
+            <div class="section-content">
+                <div class="section-label">02 — Risk Factors</div>
+                <h2 class="section-title">Unique Cardiovascular Profile</h2>
+                <p class="section-description">
+                    The INTERHEART study identified key modifiable risk factors that disproportionately 
+                    affect South Asian populations, creating a unique cardiovascular risk profile.
+                </p>
+                
+                <div class="risk-visualization">
+                    <div class="risk-center">
+                        <div class="heart-pulse"></div>
+                        <span>MI Risk</span>
+                    </div>
+                    <div class="risk-factors-orbit">
+                        <div class="risk-factor" data-factor="diabetes" style="--angle: 0deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">🩸</span>
+                                <span class="factor-name">Diabetes</span>
+                                <span class="factor-stat">Higher prevalence</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="obesity" style="--angle: 45deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">⚖️</span>
+                                <span class="factor-name">Central Obesity</span>
+                                <span class="factor-stat">Ectopic fat</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="dyslipidemia" style="--angle: 90deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">🧬</span>
+                                <span class="factor-name">Dyslipidemia</span>
+                                <span class="factor-stat">Low HDL</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="hypertension" style="--angle: 135deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">💓</span>
+                                <span class="factor-name">Hypertension</span>
+                                <span class="factor-stat">Regional variance</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="smoking" style="--angle: 180deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">🚬</span>
+                                <span class="factor-name">Smoking</span>
+                                <span class="factor-stat">Tobacco use</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="stress" style="--angle: 225deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">🧠</span>
+                                <span class="factor-name">Psychosocial Stress</span>
+                                <span class="factor-stat">Key modifier</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="diet" style="--angle: 270deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">🍽️</span>
+                                <span class="factor-name">Diet</span>
+                                <span class="factor-stat">Insulin resistance</span>
+                            </div>
+                        </div>
+                        <div class="risk-factor" data-factor="genetics" style="--angle: 315deg">
+                            <div class="factor-content">
+                                <span class="factor-icon">🧪</span>
+                                <span class="factor-name">Genetic Factors</span>
+                                <span class="factor-stat">Predisposition</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="regional-note">
+                    <h4>Regional Variations</h4>
+                    <p>Hypertension is most prevalent in North Indians, while dyslipidemia is highest in South Indians and Pakistanis. Bangladeshis show greater prevalence of diabetes compared to other subgroups.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ML Approach Section -->
+        <section id="ml-approach" class="section ml-section">
+            <div class="section-content">
+                <div class="section-label">03 — Machine Learning Approach</div>
+                <h2 class="section-title">AI-Powered Diagnostics</h2>
+                <p class="section-description">
+                    Machine learning algorithms show remarkable potential in analyzing complex 
+                    multimodal data for improved MI prediction and diagnosis.
+                </p>
+
+                <div class="ml-pipeline">
+                    <div class="pipeline-stage input-stage">
+                        <h4>Input Data</h4>
+                        <div class="data-types">
+                            <div class="data-type">
+                                <span class="data-icon">📈</span>
+                                <span>ECG Signals</span>
+                            </div>
+                            <div class="data-type">
+                                <span class="data-icon">🩺</span>
+                                <span>Clinical Data</span>
+                            </div>
+                            <div class="data-type">
+                                <span class="data-icon">🧬</span>
+                                <span>Biomarkers</span>
+                            </div>
+                            <div class="data-type">
+                                <span class="data-icon">🖼️</span>
+                                <span>Imaging</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-arrow">→</div>
+
+                    <div class="pipeline-stage processing-stage">
+                        <h4>ML Models</h4>
+                        <div class="neural-network" id="neural-network">
+                            <canvas id="nn-canvas"></canvas>
+                        </div>
+                        <div class="model-types">
+                            <span class="model-tag">CNN</span>
+                            <span class="model-tag">Transformer</span>
+                            <span class="model-tag">Random Forest</span>
+                            <span class="model-tag">XGBoost</span>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-arrow">→</div>
+
+                    <div class="pipeline-stage output-stage">
+                        <h4>Outputs</h4>
+                        <div class="outputs">
+                            <div class="output-item">
+                                <span class="output-value">Risk Score</span>
+                                <div class="output-bar" style="--width: 85%"></div>
+                            </div>
+                            <div class="output-item">
+                                <span class="output-value">MI Detection</span>
+                                <div class="output-bar" style="--width: 92%"></div>
+                            </div>
+                            <div class="output-item">
+                                <span class="output-value">Mortality Prediction</span>
+                                <div class="output-bar" style="--width: 78%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accuracy-showcase">
+                    <div class="accuracy-card">
+                        <div class="accuracy-ring" data-value="94">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="ring-bg" cx="50" cy="50" r="45"/>
+                                <circle class="ring-progress" cx="50" cy="50" r="45"/>
+                            </svg>
+                            <span class="accuracy-value">94%</span>
+                        </div>
+                        <h4>ECG-based Detection</h4>
+                        <p>CNN accuracy in MI detection from 12-lead ECG</p>
+                    </div>
+                    <div class="accuracy-card">
+                        <div class="accuracy-ring" data-value="89">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="ring-bg" cx="50" cy="50" r="45"/>
+                                <circle class="ring-progress" cx="50" cy="50" r="45"/>
+                            </svg>
+                            <span class="accuracy-value">89%</span>
+                        </div>
+                        <h4>Risk Stratification</h4>
+                        <p>Ensemble models for STEMI mortality prediction</p>
+                    </div>
+                    <div class="accuracy-card">
+                        <div class="accuracy-ring" data-value="91">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="ring-bg" cx="50" cy="50" r="45"/>
+                                <circle class="ring-progress" cx="50" cy="50" r="45"/>
+                            </svg>
+                            <span class="accuracy-value">91%</span>
+                        </div>
+                        <h4>Multimodal Analysis</h4>
+                        <p>Combined clinical and imaging data fusion</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Section -->
+        <section id="future" class="section future-section">
+            <div class="section-content">
+                <div class="section-label">04 — The Future</div>
+                <h2 class="section-title">Path Forward</h2>
+                
+                <div class="future-vision">
+                    <div class="vision-card">
+                        <div class="vision-number">01</div>
+                        <h3>South Asian-Specific Risk Scores</h3>
+                        <p>Development of comprehensive cardiovascular risk calculators that incorporate unique South Asian risk factors, including ApoB/ApoA-1 ratio and coronary artery calcium scores.</p>
+                    </div>
+                    <div class="vision-card">
+                        <div class="vision-number">02</div>
+                        <h3>Diverse Training Datasets</h3>
+                        <p>Building large-scale, high-quality datasets from South Asian populations to train ML models that accurately reflect this demographic's unique characteristics.</p>
+                    </div>
+                    <div class="vision-card">
+                        <div class="vision-number">03</div>
+                        <h3>Clinical Integration</h3>
+                        <p>Seamless integration of AI-powered diagnostic tools into clinical workflows, enabling real-time risk assessment and early intervention strategies.</p>
+                    </div>
+                    <div class="vision-card">
+                        <div class="vision-number">04</div>
+                        <h3>Explainable AI</h3>
+                        <p>Development of interpretable models that clinicians can trust, providing transparent reasoning behind predictions for better patient care.</p>
+                    </div>
+                </div>
+
+                <div class="call-to-action">
+                    <h3>Bridging the Gap</h3>
+                    <p>By combining domain expertise with advanced machine learning, we can create more equitable healthcare solutions that address the unique cardiovascular challenges faced by South Asian populations.</p>
+                    <a href="https://www.nature.com/articles/s44325-024-00040-8" target="_blank" class="cta-button">
+                        Read Full Paper
+                        <span class="arrow">→</span>
+                    </a>
+                </div>
+
+                <footer class="paper-citation">
+                    <p>Rejeleene, R., Chidambaram, V., Chatrathi, M. et al. Addressing myocardial infarction in South-Asian populations: risk factors and machine learning approaches. <em>npj Cardiovasc Health</em> 2, 4 (2025).</p>
+                    <p class="doi">DOI: 10.1038/s44325-024-00040-8</p>
+                </footer>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Three.js and GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
+
